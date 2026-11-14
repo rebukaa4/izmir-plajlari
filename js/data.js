@@ -130,7 +130,7 @@ const PLAJLAR = [
       "images/ilica/ilica-7.jpg"
     ],
     kaynaklar: ["tripadvisor.com.tr", "gezinomi.com"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=Il%C4%B1ca+Halk+Plaj%C4%B1+%C3%87e%C5%9Fme"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.30921,26.37725",
   },
   {
     id: 3,
@@ -201,7 +201,7 @@ const PLAJLAR = [
       "images/kleopatra/kleopatra-7.png"
     ],
     kaynaklar: ["bizevdeyokuz.com"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=Kleopatra+Plaj%C4%B1+%C3%87e%C5%9Fme"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.23119,26.32869",
   },
   {
     id: 4,
@@ -273,7 +273,7 @@ const PLAJLAR = [
       "images/ekmeksiz/ekmeksiz-8.webp"
     ],
     kaynaklar: ["tripadvisor.com.tr"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=Ekmeksiz+Plaj%C4%B1+Seferihisar"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.17462,26.77458",
   },
   {
     id: 5,
@@ -342,7 +342,7 @@ const PLAJLAR = [
       "images/akkum/akkum-5.webp"
     ],
     kaynaklar: ["gezinomi.com"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=Akkum+Plaj%C4%B1+Seferihisar"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.19066,26.77313",
   },
   {
     id: 6,
@@ -411,7 +411,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "bizevdeyokuz.com"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=Tekke+Halk+Plaj%C4%B1+%C3%87e%C5%9Fme"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.32846,26.29718",
   },
   {
     id: 7,
@@ -420,7 +420,7 @@ const PLAJLAR = [
     il: "İzmir",
     zemin: "Kumsal",
     derinlik: "Sığ",
-    park: "bilinmiyor",
+    park: "yok",
     parkNotu: "Park yeri yok, tek yön kuralına uyılmıyor. Boyalık oteli önü kaos. Polis tarafından ceza kesilme riski.",
     dus: false,
     tuvalet: false,
@@ -616,7 +616,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=P%C4%B1rlanta+Plaj%C4%B1+%C3%87e%C5%9Fme"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.28514,26.24919",
   },
   {
     id: 10,
@@ -891,7 +891,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezinomi.com", "bizevdeyokuz.com", "plajrehber.com"],
-    haritaLinki: "https://www.google.com/maps/search/?api=1&query=Dikili+Halk+Plajı"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=39.07768,26.88718",
   },
   {
     id: 15,
@@ -1092,7 +1092,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezinomi.com"],
-    haritaLinki: "https://maps.google.com/?q=Çukuraltı+Halk+Plajı+Menderes+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.01780,27.09038",
   },
   {
     id: 18,
@@ -1162,7 +1162,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["bizevdeyokuz.com"],
-    haritaLinki: "https://maps.google.com/?q=Pamucak+Plajı+Selçuk+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=37.93769,27.27841",
   },
   {
     id: 19,
@@ -1183,7 +1183,7 @@ const PLAJLAR = [
     aliverisYemeIcme: "Plajda büfe var, sahil boyunca deniz manzaralı kafe ve restoranlar bulunuyor; market ve diğer işletmeler Sığacık merkezinde.",
     cocukUygun: "Deniz çok hızlı derinleşmiyor, aileler tarafından tercih ediliyor.",
     kalabalik: "Sığacık'tan Pamucak'a uzanan uzun kıyı şeridi sayesinde kalabalık dağılıyor.",
-    temizlik: "Kaynaklar arasında çelişki var: bazı ziyaretçiler temiz ve berrak olduğunu, bazıları ise düzensiz yapılaşma ve kirlilik olduğunu belirtiyor.",
+    temizlik: "Ziyaretçi yorumları ikiye ayrılıyor: deniz genelde temiz ve berrak bulunuyor; çevredeki düzensiz yapılaşma ve yer yer kirlilik ise eleştiriliyor.",
     notlar: "Seferihisar Belediyesi işletiyor, giriş ücretsiz. Seferihisar merkeze ~4 km, İzmir merkeze ~52 km. Engelli rampası ve denize giriş aracı mevcut. Girişi kayalık, ilerisi kumluktur.",
     ceviriler: {
       en: {
@@ -1192,7 +1192,7 @@ const PLAJLAR = [
         dalgaDurumu: "The sea can get choppy on windy days.",
         cocukUygun: "The sea doesn't deepen too quickly, favored by families.",
         kalabalik: "Thanks to the long coastline stretching from Sığacık to Pamucak, crowds spread out.",
-        temizlik: "Sources conflict: some visitors say it's clean and clear, others mention disorganized development and pollution.",
+        temizlik: "Visitor reviews are split: the sea is generally found clean and clear, while the unplanned development around the beach and occasional litter draw criticism.",
         notlar: "Run by Seferihisar Municipality, free entry. About 4 km from central Seferihisar, ~52 km from central İzmir. There's a disabled-access ramp and a sea-entry device. Entry is rocky, further in is sandy.",
         parkNotu: "There are paid car parks around the beach; those who don't want to pay look for spots in side streets a bit further away. Traffic and parking can be difficult on summer weekends.",
         yayaMesafe: "The car park is about 100 metres from the beach; you can drive close to the beach.",
@@ -1204,7 +1204,7 @@ const PLAJLAR = [
         dalgaDurumu: "An windigen Tagen kann das Meer aufgewühlt sein.",
         cocukUygun: "Das Meer wird nicht zu schnell tief, bei Familien beliebt.",
         kalabalik: "Dank der langen Küstenlinie von Sığacık bis Pamucak verteilt sich die Menge.",
-        temizlik: "Die Quellen widersprechen sich: Manche Besucher sagen, es sei sauber und klar, andere erwähnen unorganisierte Bebauung und Verschmutzung.",
+        temizlik: "Die Besucherbewertungen sind geteilt: Das Meer gilt allgemein als sauber und klar, die ungeordnete Bebauung ringsum und gelegentlicher Müll werden jedoch kritisiert.",
         notlar: "Betrieben von der Gemeinde Seferihisar, kostenloser Eintritt. Etwa 4 km vom Zentrum Seferihisar, ~52 km vom Zentrum İzmir entfernt. Es gibt eine Rollstuhlrampe und ein Gerät zum Einstieg ins Meer. Der Eingang ist felsig, weiter hinten sandig.",
         parkNotu: "Rund um den Strand gibt es kostenpflichtige Parkplätze; wer nicht zahlen möchte, sucht in etwas entfernteren Seitenstraßen. An Sommerwochenenden kann es Verkehrs- und Parkprobleme geben.",
         yayaMesafe: "Der Parkplatz liegt etwa 100 Meter vom Strand entfernt; man kann nah heranfahren.",
@@ -1216,7 +1216,7 @@ const PLAJLAR = [
         dalgaDurumu: "В ветреные дни море может волноваться.",
         cocukUygun: "Море не углубляется слишком быстро, предпочитается семьями.",
         kalabalik: "Благодаря длинной береговой линии от Сыгаджика до Памуджака толпы рассредоточены.",
-        temizlik: "Источники противоречат друг другу: одни посетители говорят, что чисто и прозрачно, другие упоминают беспорядочную застройку и загрязнение.",
+        temizlik: "Отзывы посетителей расходятся: море в целом считают чистым и прозрачным, но беспорядочную застройку вокруг и местами мусор критикуют.",
         notlar: "Управляется муниципалитетом Сеферихисар, вход бесплатный. Около 4 км от центра Сеферихисара, ~52 км от центра Измира. Есть пандус для инвалидов и устройство для входа в море. Вход каменистый, дальше песчаный — поэтому тип дна обновлён на «Песок-Камень».",
         parkNotu: "Вокруг пляжа есть платные парковки; кто не хочет платить, ищет место в переулках подальше. Летом по выходным возможны пробки и трудности с парковкой.",
         yayaMesafe: "Парковка примерно в 100 метрах от пляжа; подъехать можно близко.",
@@ -1231,7 +1231,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Akarca+Halk+Plajı+Seferihisar+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.16690,26.80767",
   },
   {
     id: 20,
@@ -1298,7 +1298,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["bizevdeyokuz.com", "tripadvisor.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Pissa+Koyu+Dikili+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=39.01822,26.79963",
   },
   {
     id: 22,
@@ -1371,7 +1371,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "bizevdeyokuz.com", "gezinomi.com"],
-    haritaLinki: "https://maps.google.com/?q=Altınkum+Plajı+Çeşme+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.27024,26.26010",
   },
   {
     id: 23,
@@ -1440,7 +1440,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezinomi.com", "bizevdeyokuz.com", "tripadvisor.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Sazlıca+Plajı+Foça+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.73604,26.78014",
   },
   {
     id: 24,
@@ -1655,7 +1655,7 @@ const PLAJLAR = [
     kabin: true,
     yayaMesafe: "",
     sezlong: "Halk plajında şemsiye/şezlong kiralanabiliyor.",
-    dalgaDurumu: "Kaynaklar arasında farklılık var: bazı kaynaklar hafif rüzgarlı ama dalgasız bir yapı tanımlarken, bazıları rüzgarlı/dalgalı ve rüzgar sörfüne uygun bir bölge olarak tarif ediyor — muhtemelen rüzgar yönüne ve mevsime göre değişkenlik gösteriyor.",
+    dalgaDurumu: "Genelde hafif rüzgârlı ama dalgasız; rüzgârın güçlendiği günlerde dalga oluşuyor ve bölge rüzgâr sörfüne uygun hâle geliyor. Rüzgâr yönüne ve mevsime göre değişiyor.",
     aliverisYemeIcme: "Yolun bir tarafında restoran ve kafeler var, diğer tarafı plaj.",
     cocukUygun: "İlk 250 metrenin sığ olması yüzme bilmeyenler ve çocuklu aileler için avantaj sağlıyor.",
     kalabalik: "Çeşme'nin kalabalık ve yoğun ortamından uzaklaşmak isteyenlerin tercih ettiği, göreceli olarak daha sakin bir plaj; yine de tatil dönemlerinde aşırı kalabalıklaşabiliyor.",
@@ -1665,7 +1665,7 @@ const PLAJLAR = [
       en: {
         tuvaletNotu: "Changing cabin and toilet available.",
         sezlong: "Umbrella/sunbed rental available at the public beach.",
-        dalgaDurumu: "Sources differ: some describe it as slightly windy but wave-free, others describe it as windy/wavy and suitable for windsurfing — likely varies with wind direction and season.",
+        dalgaDurumu: "Usually slightly windy but wave-free; on days when the wind picks up, waves form and the area becomes suitable for windsurfing. Varies with wind direction and season.",
         aliverisYemeIcme: "There are restaurants and cafes on one side of the road, the beach on the other.",
         cocukUygun: "The first 250 meters being shallow is an advantage for non-swimmers and families with children.",
         kalabalik: "A relatively calmer beach favored by those wanting to escape Çeşme's crowded, busy atmosphere; still can get very crowded during holiday periods.",
@@ -1674,7 +1674,7 @@ const PLAJLAR = [
       de: {
         tuvaletNotu: "Umkleidekabine und Toilette vorhanden.",
         sezlong: "Sonnenschirm-/Liegenverleih am öffentlichen Strand verfügbar.",
-        dalgaDurumu: "Die Quellen unterscheiden sich: manche beschreiben ihn als leicht windig, aber wellenfrei, andere als windig/wellig und geeignet für Windsurfen — variiert vermutlich mit Windrichtung und Jahreszeit.",
+        dalgaDurumu: "Meist leicht windig, aber wellenfrei; an Tagen mit stärkerem Wind entstehen Wellen und das Gebiet eignet sich zum Windsurfen. Je nach Windrichtung und Jahreszeit unterschiedlich.",
         aliverisYemeIcme: "Auf einer Straßenseite gibt es Restaurants und Cafés, auf der anderen den Strand.",
         cocukUygun: "Die ersten 250 Meter sind flach, ein Vorteil für Nichtschwimmer und Familien mit Kindern.",
         kalabalik: "Ein relativ ruhigerer Strand, bevorzugt von jenen, die der überfüllten, geschäftigen Atmosphäre Çeşmes entkommen wollen; kann in der Ferienzeit dennoch sehr voll werden.",
@@ -1683,7 +1683,7 @@ const PLAJLAR = [
       ru: {
         tuvaletNotu: "Есть кабинка для переодевания и туалет.",
         sezlong: "На общественном пляже доступна аренда зонтиков/шезлонгов.",
-        dalgaDurumu: "Источники расходятся: одни описывают лёгкий ветер без волн, другие — ветрено/волнисто и подходит для виндсёрфинга — вероятно, меняется в зависимости от направления ветра и сезона.",
+        dalgaDurumu: "Обычно лёгкий ветер и без волн; в дни, когда ветер усиливается, появляются волны и место подходит для виндсёрфинга. Зависит от направления ветра и сезона.",
         aliverisYemeIcme: "На одной стороне дороги рестораны и кафе, на другой — пляж.",
         cocukUygun: "Мелководье на первых 250 метрах — преимущество для не умеющих плавать и семей с детьми.",
         kalabalik: "Относительно спокойный пляж, который выбирают желающие уйти от многолюдной, шумной атмосферы Чешме; тем не менее в праздничные периоды может быть очень многолюдно.",
@@ -1817,7 +1817,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "gezinomi.com"],
-    haritaLinki: "https://maps.google.com/?q=Ardıç+Plajı+Mordoğan+Karaburun+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.52954,26.61343",
   },
   {
     id: 31,
@@ -2018,7 +2018,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "bizevdeyokuz.com"],
-    haritaLinki: "https://maps.google.com/?q=Delikli+Koyu+Alaçatı+Çeşme+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.22901,26.34403",
   },
   {
     id: 35,
@@ -2026,7 +2026,7 @@ const PLAJLAR = [
     ilce: "Karaburun",
     il: "İzmir",
     zemin: "Çakıl",
-    derinlik: "Derin",
+    derinlik: "Sığ",
     park: "kismi",
     parkNotu: "Girişe yakın kısımda ücretli bir otopark var; biraz daha geride ücretsiz park imkanı da bulunuyor.",
     dus: true,
@@ -2145,7 +2145,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["bizevdeyokuz.com", "gezinomi.com", "rotasenin.com"],
-    haritaLinki: "https://maps.google.com/?q=Bademli+Halk+Plajı+Dikili+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=39.03688,26.81717",
   },
   {
     id: 37,
@@ -2208,7 +2208,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Kargacık+Koyu+Menderes+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=37.98462,27.16944",
   },
   {
     id: 38,
@@ -2279,7 +2279,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "gezinomi.com", "hadidenize.com"],
-    haritaLinki: "https://maps.google.com/?q=Urla+Kum+Plajı+İzmir"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=38.36118,26.78302",
   },
   {
     id: 39,
@@ -2604,7 +2604,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "gezinomi.com", "kusadasi.com.tr", "cumhuriyet.com.tr", "eksisozluk.com"],
-    haritaLinki: "https://maps.google.com/?q=Kadınlar+Denizi+Plajı+Kuşadası+Aydın"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=37.84485,27.24307",
   },
 
   {
@@ -2676,7 +2676,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezinomi.com", "kusadasi.com.tr", "hurriyet.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Sevgi+Plajı+Davutlar+Kuşadası+Aydın"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=37.74022,27.24847",
   },
 
   {
@@ -2968,7 +2968,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezinomi.com", "yerelrehber.com", "neredekal.com"],
-    haritaLinki: "https://maps.google.com/?q=Akbük+Koyu+Didim+Aydın"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=37.38175,27.43192",
   },
 
   {
@@ -3310,7 +3310,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["otuzbeslik.com", "bodrumdabugun.com", "urlaubsguru.at (uluslararası kaynak)"],
-    haritaLinki: "https://maps.google.com/?q=Akyarlar+Halk+Plajı+Bodrum+Muğla"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.96698,27.29007",
   },
 
   {
@@ -3377,7 +3377,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["yoldaolmak.com", "fethiye.bel.tr"],
-    haritaLinki: "https://maps.google.com/?q=Çalış+Plajı+Fethiye+Muğla"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.66701,29.10545",
   },
 
   {
@@ -3542,7 +3542,7 @@ const PLAJLAR = [
     kabin: true,
     yayaMesafe: "Araçla plajın hemen yanındaki otoparka kadar gelinebiliyor.",
     sezlong: "Şezlong ve şemsiye kiralanabiliyor.",
-    dalgaDurumu: "Bazı kaynaklara göre hafif dalgalı ve derin, bazılarına göre sakin ve sığ — muhtemelen mevsime/rüzgara göre değişiyor.",
+    dalgaDurumu: "Deniz genelde sakin ve sığ; rüzgârlı günlerde hafif dalga olabiliyor.",
     aliverisYemeIcme: "Restoran mevcut.",
     cocukUygun: "Deniz yaklaşık yüz metreye kadar bel hizasını geçmiyor ve tabanı kum; çocuklu aileler ve yüzme bilmeyenler için ideal. Plajda cankurtaran ve çocuk parkı var.",
     kalabalik: "Hafta içi fazla kalabalık değil; hafta sonları, bayram tatillerinde ve yaz sezonunun yoğun dönemlerinde kalabalıklaşabiliyor. Sakin bir deniz keyfi için sabah erken saatler öneriliyor.",
@@ -3553,7 +3553,7 @@ const PLAJLAR = [
         parkNotu: "A fee applies for entry by private vehicle; there's a lower fee for entry by public transport or on foot (this fee includes use of shower/toilet).",
         tuvaletNotu: "Shower, toilet and changing rooms are available.",
         sezlong: "Sunbeds and umbrellas can be rented.",
-        dalgaDurumu: "Some sources describe it as slightly wavy and deep, others as calm and shallow — likely varies by season/wind.",
+        dalgaDurumu: "The sea is generally calm and shallow; light waves are possible on windy days.",
         aliverisYemeIcme: "A restaurant is available.",
         kalabalik: "Not very crowded on weekdays; can get crowded on weekends, public holidays, and during peak summer periods. Early morning is recommended for a calmer sea experience.",
         temizlik: "The water is described as beautiful and calm.",
@@ -3565,7 +3565,7 @@ const PLAJLAR = [
         parkNotu: "Bei der Einfahrt mit dem eigenen Fahrzeug wird eine Gebühr erhoben; für den Eintritt mit öffentlichen Verkehrsmitteln oder zu Fuß gilt eine niedrigere Gebühr (diese beinhaltet die Nutzung von Dusche/Toilette).",
         tuvaletNotu: "Dusche, Toilette und Umkleideräume vorhanden.",
         sezlong: "Liegen und Sonnenschirme können gemietet werden.",
-        dalgaDurumu: "Manche Quellen beschreiben ihn als leicht wellig und tief, andere als ruhig und flach — variiert vermutlich je nach Jahreszeit/Wind.",
+        dalgaDurumu: "Das Meer ist meist ruhig und flach; an windigen Tagen sind leichte Wellen möglich.",
         aliverisYemeIcme: "Ein Restaurant ist vorhanden.",
         kalabalik: "Unter der Woche nicht sehr überfüllt; an Wochenenden, Feiertagen und in der Hochsaison im Sommer kann es voll werden. Für ein ruhigeres Meererlebnis wird der frühe Morgen empfohlen.",
         temizlik: "Das Wasser wird als schön und ruhig beschrieben.",
@@ -3577,7 +3577,7 @@ const PLAJLAR = [
         parkNotu: "За въезд на личном транспорте взимается плата; при входе на общественном транспорте или пешком плата ниже (включает пользование душем/туалетом).",
         tuvaletNotu: "Есть душ, туалет и раздевалки.",
         sezlong: "Можно арендовать шезлонги и зонтики.",
-        dalgaDurumu: "Одни источники описывают его как слегка волнистый и глубокий, другие — как спокойный и мелкий — вероятно, меняется в зависимости от сезона/ветра.",
+        dalgaDurumu: "Море обычно спокойное и мелкое; в ветреные дни возможны небольшие волны.",
         aliverisYemeIcme: "Есть ресторан.",
         kalabalik: "В будни не очень многолюдно; по выходным, в праздники и в пиковые летние периоды может быть многолюдно. Для спокойного отдыха на море рекомендуется раннее утро.",
         temizlik: "Вода описывается как красивая и спокойная.",
@@ -3879,7 +3879,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["yerelrehber.com", "turnkeybodrum.com", "otuzbeslik.com"],
-    haritaLinki: "https://maps.google.com/?q=Karaincir+Plajı+Bodrum+Muğla"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.97447,27.29919",
   },
 
   {
@@ -4167,7 +4167,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["kulturportali.gov.tr", "marmarisavantaj.com", "marmarisim.com"],
-    haritaLinki: "https://maps.google.com/?q=Kumlubük+Plajı+Marmaris+Muğla"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.74688,28.26965",
   },
 
   {
@@ -4247,50 +4247,50 @@ const PLAJLAR = [
     ilce: "Marmaris",
     il: "Muğla",
     zemin: "Kum-Çakıl",
-    derinlik: "Derin",
+    derinlik: "Sığ",
     park: "kismi",
-    parkNotu: "Kaynaklar arasında farklılık var: bazıları otopark olmadığını, bazıları plaj önünde ücretli otopark bulunduğunu belirtiyor; yol kenarına park etmek de mümkün.",
+    parkNotu: "Plajın önünde ücretli bir otopark var; yol kenarına park etmek de mümkün.",
     dus: true,
     tuvalet: true,
     tuvaletNotu: "Marmaris Belediyesi tarafından yerleştirilen seyyar duş, tuvalet ve soyunma kabinleri mevcut.",
     kabin: true,
     yayaMesafe: "",
     sezlong: "Şemsiye kiralanabiliyor.",
-    dalgaDurumu: "Kaynaklar arasında çelişki var: bazıları hızlı derinleştiği için çocuklu aileler açısından dikkat gerektirdiğini, bazıları su sıcaklığı ve derinliğin çocuklar için ideal olduğunu belirtiyor.",
+    dalgaDurumu: "Korunaklı bir koy; deniz genelde sakin ve ılık.",
     aliverisYemeIcme: "Plajın çevresinde balık ve meze sunan kafe ve restoranlar var.",
-    cocukUygun: "Kaynaklar arasında çelişkili bilgi var, dalga durumu notuna bakınız.",
+    cocukUygun: "Kıyıya yakın sular uzun mesafe boyunca sığ; çocuklu aileler için uygun bulunuyor.",
     kalabalik: "Yazın hafta sonları çok kalabalık, günde ortalama binlerce ziyaretçi alıyor; erken saatlerde gitmek öneriliyor.",
     temizlik: "Kalabalık günlerde su bulanıklaşabiliyor.",
     notlar: "Sualtındaki kumlu yol üzerinde yaklaşık 600 metre yürüyerek karşı kıyıya geçilebiliyor; bu özelliğiyle ünlü. Tekne trafiği yoğun.",
     ceviriler: {
       en: {
-        parkNotu: "Sources differ: some say there's no parking, others say there's paid parking in front of the beach; roadside parking is also possible.",
+        parkNotu: "There is a paid car park in front of the beach; roadside parking is also possible.",
         tuvaletNotu: "Portable showers, toilets and changing cabins placed by Marmaris Municipality are available.",
         sezlong: "Umbrella rental available.",
-        dalgaDurumu: "Sources conflict: some say it deepens quickly, requiring caution for families with children, others say the water temperature and depth are ideal for children.",
-        cocukUygun: "Conflicting information among sources — see the wave condition note.",
+        dalgaDurumu: "A sheltered cove; the sea is generally calm and warm.",
+        cocukUygun: "The water near the shore stays shallow for a long way; considered suitable for families with children.",
         kalabalik: "Very crowded on summer weekends, receiving thousands of visitors a day on average; arriving early is recommended.",
         temizlik: "The water can become murky on crowded days.",
         notlar: "Famous for the underwater sandbank path you can walk about 600 meters along to reach the opposite shore. Boat traffic is heavy.",
         aliverisYemeIcme: "Cafés and restaurants serving fish and meze around the beach."
       },
       de: {
-        parkNotu: "Die Quellen widersprechen sich: manche sagen, es gebe keinen Parkplatz, andere sprechen von kostenpflichtigem Parken vor dem Strand; Parken am Straßenrand ist ebenfalls möglich.",
+        parkNotu: "Vor dem Strand gibt es einen kostenpflichtigen Parkplatz; Parken am Straßenrand ist ebenfalls möglich.",
         tuvaletNotu: "Von der Gemeinde Marmaris aufgestellte mobile Duschen, Toiletten und Umkleidekabinen vorhanden.",
         sezlong: "Sonnenschirmverleih verfügbar.",
-        dalgaDurumu: "Die Quellen widersprechen sich: manche sagen, es werde schnell tief, was bei Familien mit Kindern Vorsicht erfordert, andere sagen, Wassertemperatur und Tiefe seien ideal für Kinder.",
-        cocukUygun: "Widersprüchliche Angaben zwischen den Quellen — siehe Hinweis zum Wellengang.",
+        dalgaDurumu: "Eine geschützte Bucht; das Meer ist meist ruhig und warm.",
+        cocukUygun: "Das Wasser bleibt in Ufernähe weit hinaus flach; gilt als geeignet für Familien mit Kindern.",
         kalabalik: "An Sommerwochenenden sehr überfüllt, empfängt im Schnitt Tausende Besucher pro Tag; frühes Kommen wird empfohlen.",
         temizlik: "An überfüllten Tagen kann das Wasser trüb werden.",
         notlar: "Berühmt für den unterirdischen Sandweg, den man etwa 600 Meter zu Fuß zum gegenüberliegenden Ufer gehen kann. Starker Bootsverkehr.",
         aliverisYemeIcme: "Rund um den Strand gibt es Cafés und Restaurants mit Fisch und Meze."
       },
       ru: {
-        parkNotu: "Источники расходятся: одни говорят, что парковки нет, другие — что перед пляжем есть платная парковка; также возможна парковка у обочины.",
+        parkNotu: "Перед пляжем есть платная парковка; можно также припарковаться у дороги.",
         tuvaletNotu: "Есть переносные душевые, туалеты и кабинки для переодевания, установленные муниципалитетом Мармариса.",
         sezlong: "Доступна аренда зонтиков.",
-        dalgaDurumu: "Источники противоречат друг другу: одни говорят, что быстро углубляется, что требует осторожности для семей с детьми, другие — что температура воды и глубина идеальны для детей.",
-        cocukUygun: "Противоречивая информация в источниках — см. примечание о волнах.",
+        dalgaDurumu: "Защищённая бухта; море обычно спокойное и тёплое.",
+        cocukUygun: "Вода у берега долго остаётся мелкой; считается подходящим для семей с детьми.",
         kalabalik: "Очень многолюдно по летним выходным, в среднем тысячи посетителей в день; рекомендуется приезжать рано.",
         temizlik: "В многолюдные дни вода может становиться мутной.",
         notlar: "Знаменит подводной песчаной дорожкой, по которой можно пройти около 600 метров до противоположного берега. Интенсивное движение лодок.",
@@ -4309,7 +4309,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["hurriyet.com.tr", "bujuyollarda.com", "teknekirala.com"],
-    haritaLinki: "https://maps.google.com/?q=Kızkumu+Plajı+Marmaris+Muğla"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.75746,28.13003",
   },
 
   {
@@ -4450,7 +4450,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["kampyerleri.org", "seyyahdefteri.com", "gezilmesigerekenyerler.com"],
-    haritaLinki: "https://maps.google.com/?q=Karaot+Plajı+Yanıklar+Fethiye+Muğla"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.69384,29.03971",
   },
 
   {
@@ -4527,7 +4527,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["tripadvisor.com.tr", "gezinomi.com", "urlaubsguru.de"],
-    haritaLinki: "https://maps.google.com/?q=Konyaaltı+Plajı+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.86477,30.64493",
   },
 
   {
@@ -4599,7 +4599,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezinomi.com", "rotasenin.com", "advantour.com", "turkeytravelplanner.com"],
-    haritaLinki: "https://maps.google.com/?q=Lara+Halk+Plajı+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.84933,30.83450",
   },
 
   {
@@ -4613,7 +4613,7 @@ const PLAJLAR = [
     parkNotu: "Resmi bir otopark yok; yol kenarında sınırlı sayıda park alanı var, talep yüksek olduğu için genelde dolu oluyor. Yoğun günlerde yüzlerce araç dar yol kenarına park ediyor, bu da yayalar için tehlikeli olabiliyor.",
     dus: true,
     tuvalet: true,
-    tuvaletNotu: "Belediyeye ait kabin ve tuvalet var; bazı kaynaklara göre duş/tuvalet kullanımı ücretli olabiliyor, bu konu kesinleşmemiş.",
+    tuvaletNotu: "Belediyeye ait soyunma kabini ve tuvalet var; duş ve tuvalet kullanımı ücretli olabiliyor.",
     kabin: true,
     yayaMesafe: "Sahil yolundan plaja inen 187 basamaklı merdivenle ulaşılıyor.",
     sezlong: "Sahildeki işletmeden kiralanabiliyor.",
@@ -4626,7 +4626,7 @@ const PLAJLAR = [
     ceviriler: {
       en: {
         parkNotu: "There's no official parking lot; limited roadside parking exists but tends to fill up due to high demand. On busy days hundreds of cars park along the narrow road, which can be dangerous for pedestrians.",
-        tuvaletNotu: "There are municipal changing cabins and toilets; some sources say the shower/toilet use may be paid, this is not fully confirmed.",
+        tuvaletNotu: "Municipal changing cabins and toilets are available; use of the showers and toilets may be charged.",
         yayaMesafe: "Reached via a 187-step staircase down from the coastal road to the beach.",
         sezlong: "Can be rented from the business on the beach.",
         dalgaDurumu: "A cove formed at the mouth of a canyon reaching the sea; known for its turquoise, clear water. However, visitor reviews sometimes mention it being quite wavy — conditions can vary by day/wind.",
@@ -4638,7 +4638,7 @@ const PLAJLAR = [
       },
       de: {
         parkNotu: "Es gibt keinen offiziellen Parkplatz; begrenztes Parken am Straßenrand ist möglich, füllt sich aber wegen hoher Nachfrage meist. An belebten Tagen parken Hunderte Autos am schmalen Straßenrand, was für Fußgänger gefährlich sein kann.",
-        tuvaletNotu: "Es gibt städtische Umkleidekabinen und Toiletten; einige Quellen berichten, dass Dusche/Toilette kostenpflichtig sein könnten, dies ist nicht endgültig bestätigt.",
+        tuvaletNotu: "Es gibt städtische Umkleidekabinen und Toiletten; die Nutzung von Duschen und Toiletten kann kostenpflichtig sein.",
         yayaMesafe: "Erreichbar über eine Treppe mit 187 Stufen von der Küstenstraße hinunter zum Strand.",
         sezlong: "Beim Betrieb am Strand mietbar.",
         dalgaDurumu: "Eine Bucht, die an der Mündung einer Schlucht ins Meer entstanden ist; bekannt für ihr türkisfarbenes, klares Wasser. Besucherbewertungen erwähnen jedoch manchmal recht starken Wellengang — die Bedingungen können je nach Tag/Wind variieren.",
@@ -4650,7 +4650,7 @@ const PLAJLAR = [
       },
       ru: {
         parkNotu: "Официальной парковки нет; есть ограниченное количество мест у дороги, но они обычно заняты из-за высокого спроса. В загруженные дни сотни машин паркуются вдоль узкой дороги, что может быть опасно для пешеходов.",
-        tuvaletNotu: "Есть муниципальные кабинки для переодевания и туалеты; по некоторым данным, душ/туалет могут быть платными — это не подтверждено окончательно.",
+        tuvaletNotu: "Есть муниципальные кабинки для переодевания и туалеты; пользование душем и туалетом может быть платным.",
         yayaMesafe: "К пляжу ведёт лестница из 187 ступеней, спускающаяся от прибрежной дороги.",
         sezlong: "Можно арендовать в заведении на пляже.",
         dalgaDurumu: "Бухта, образовавшаяся в устье каньона; известна бирюзовой прозрачной водой. Однако в отзывах посетителей иногда упоминается довольно сильное волнение — условия могут меняться в зависимости от дня/ветра.",
@@ -4674,7 +4674,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["bizevdeyokuz.com", "urlaubsguru.de", "gezire.com", "tripadvisor.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Kaputaş+Plajı+Kaş+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.22839,29.45002",
   },
 
   {
@@ -4942,7 +4942,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["localcappadocia.com", "teknekirala.com", "gezilmesigerekenyerler.com", "obilet.com"],
-    haritaLinki: "https://maps.google.com/?q=Akçagerme+Plajı+Kaş+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.20668,29.60165",
   },
 
   {
@@ -4973,7 +4973,8 @@ const PLAJLAR = [
         aliverisYemeIcme: "There's a cafeteria on the beach plus a few small drink/snack stands.",
         cocukUygun: "Generally considered good for families since the water stays shallow for a long stretch and the sand is fine and soft; caution is advised for wind/waves that can pick up in the afternoon.",
         kalabalik: "As a beach everyone wants to visit, it can get quite crowded.",
-        notlar: "Known as one of Turkey's longest sandy beaches; adjacent to the ancient city of Patara. The beach sits close to the administrative border between Antalya (Kaş) and Muğla (Fethiye); some sources note that part of the beach extends into the Muğla side."
+        notlar: "Known as one of Turkey's longest sandy beaches; adjacent to the ancient city of Patara. The beach sits close to the administrative border between Antalya (Kaş) and Muğla (Fethiye); some sources note that part of the beach extends into the Muğla side.",
+        temizlik: "An important nesting area for Caretta caretta sea turtles; to protect them, the beach is closed at night throughout the season."
       },
       de: {
         parkNotu: "Es gibt einen großen Parkplatz, der gemeinsam mit der antiken Stätte Patara genutzt wird; ab dem Eingang dürfen Fahrzeuge nicht weiterfahren.",
@@ -4984,7 +4985,8 @@ const PLAJLAR = [
         aliverisYemeIcme: "Am Strand gibt es eine Cafeteria sowie einige kleine Getränke-/Imbissstände.",
         cocukUygun: "Gilt allgemein als familienfreundlich, da das Wasser über eine lange Strecke flach bleibt und der Sand fein und weich ist; bei auffrischendem Wind/Wellen am Nachmittag ist Vorsicht geboten.",
         kalabalik: "Als Strand, den fast jeder besuchen möchte, kann es hier recht voll werden.",
-        notlar: "Gilt als einer der längsten Sandstrände der Türkei; grenzt an die antike Stadt Patara. Der Strand liegt nahe der Verwaltungsgrenze zwischen Antalya (Kaş) und Muğla (Fethiye); einige Quellen weisen darauf hin, dass ein Teil des Strandes auf die Muğla-Seite reicht."
+        notlar: "Gilt als einer der längsten Sandstrände der Türkei; grenzt an die antike Stadt Patara. Der Strand liegt nahe der Verwaltungsgrenze zwischen Antalya (Kaş) und Muğla (Fethiye); einige Quellen weisen darauf hin, dass ein Teil des Strandes auf die Muğla-Seite reicht.",
+        temizlik: "Ein wichtiges Nistgebiet der Unechten Karettschildkröte (Caretta caretta); zu ihrem Schutz ist der Strand während der Saison nachts gesperrt."
       },
       ru: {
         parkNotu: "Есть большая парковка, общая с античным городом Патара; от входа дальше на машине проехать нельзя.",
@@ -4995,7 +4997,8 @@ const PLAJLAR = [
         aliverisYemeIcme: "На пляже есть кафе и несколько небольших киосков с напитками/закусками.",
         cocukUygun: "В целом считается подходящим для семей, так как вода долго остаётся мелкой, а песок мелкий и мягкий; во второй половине дня стоит быть осторожнее из-за усиливающегося ветра/волн.",
         kalabalik: "Поскольку это пляж, который хотят посетить все, здесь может быть довольно людно.",
-        notlar: "Считается одним из самых длинных песчаных пляжей Турции; примыкает к античному городу Патара. Пляж расположен недалеко от административной границы между Анталией (Каш) и Мугла (Фетхие); по некоторым данным, часть пляжа заходит на сторону Мугла."
+        notlar: "Считается одним из самых длинных песчаных пляжей Турции; примыкает к античному городу Патара. Пляж расположен недалеко от административной границы между Анталией (Каш) и Мугла (Фетхие); по некоторым данным, часть пляжа заходит на сторону Мугла.",
+        temizlik: "Важное место гнездования морских черепах каретта; для их защиты пляж закрыт ночью в течение всего сезона."
       }
     },
     fotograflar: [
@@ -5012,7 +5015,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["en.wikipedia.org", "antalyatouristinformation.com", "bizevdeyokuz.com", "villacim.com.tr", "villavillam.com.tr"],
-    haritaLinki: "https://maps.google.com/?q=Patara+Plajı+Kaş+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.27161,29.28959",
   },
 
   {
@@ -5085,7 +5088,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["urlaubsguru.de", "antalyakorfez.com", "cirali.org", "etstur.com"],
-    haritaLinki: "https://maps.google.com/?q=Çıralı+Plajı+Kemer+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.40851,30.48013",
   },
 
   {
@@ -5095,8 +5098,8 @@ const PLAJLAR = [
     il: "Antalya",
     zemin: "Kum-Çakıl",
     derinlik: "Derin",
-    park: "bilinmiyor",
-    parkNotu: "Olympos antik kenti giriş kapısından ulaşılıyor, otopark düzeni netleşmedi.",
+    park: "kismi",
+    parkNotu: "Antik kent girişinde ücretli otoparklar var; pansiyon bölgesinde ücretsiz park alanları bulunuyor. Antik kent giriş bileti ayrı bir ücrettir, Çıralı tarafından plaja giriş ise ücretsiz.",
     dus: false,
     tuvalet: false,
     tuvaletNotu: "Plajın kendisinde tesis yok; en yakın duş/tuvalet antik kent giriş kapılarında, plaja ~10-15 dakika yürüyüş mesafesinde.",
@@ -5111,7 +5114,7 @@ const PLAJLAR = [
     notlar: "Önemli bir Caretta caretta yuvalama plajı; Olympos antik kenti kalıntılarıyla iç içe, gece aydınlatma ve gürültü yasağı var. Kemer-Kumluca sınırına yakın bir konumda. TripAdvisor'da 3,8/5 puanla (20 yorum) değerlendiriliyor — az sayıda yorum olduğu için puan değişken olabilir.",
     ceviriler: {
       en: {
-        parkNotu: "Reached via the entrance gate of the ancient city of Olympos; parking arrangements aren't clearly defined.",
+        parkNotu: "Paid car parks at the ancient-city entrance; free parking areas in the pension district. The ancient-city ticket is a separate fee, while access to the beach from the Çıralı side is free.",
         tuvaletNotu: "No facilities on the beach itself; the nearest shower/toilet is at the ancient city's entrance gates, about a 10-15 minute walk from the beach.",
         yayaMesafe: "About a 10-15 minute walk from the ancient city's entrance/facility area to the beach; the shoreline is about 3 km. It's effectively a continuation of Çıralı Beach, but there's no direct vehicle route between the two; the most practical way is to drive to Çıralı and cross the narrow stream between them to reach the Olympos side.",
         sezlong: "Largely undeveloped; organized rental is limited. No sunbeds/umbrellas, and no safety rope in the water.",
@@ -5123,7 +5126,7 @@ const PLAJLAR = [
         dalgaDurumu: "The sea is generally pebbly but clear and calm; water shoes are recommended."
       },
       de: {
-        parkNotu: "Erreichbar über das Eingangstor der antiken Stadt Olympos; die Parkregelung ist nicht klar definiert.",
+        parkNotu: "Kostenpflichtige Parkplätze am Eingang der antiken Stadt; im Pensionsviertel gibt es kostenlose Parkflächen. Das Ticket für die antike Stadt ist eine separate Gebühr, der Zugang zum Strand von der Çıralı-Seite ist kostenlos.",
         tuvaletNotu: "Keine Einrichtungen am Strand selbst; die nächste Dusche/Toilette befindet sich an den Eingangstoren der antiken Stadt, etwa 10-15 Gehminuten vom Strand entfernt.",
         yayaMesafe: "Etwa 10-15 Gehminuten vom Eingangs-/Einrichtungsbereich der antiken Stadt zum Strand; die Küstenlinie ist etwa 3 km lang. Er ist praktisch eine Fortsetzung des Strandes von Çıralı, es gibt jedoch keine direkte Fahrzeugverbindung zwischen beiden; am praktischsten ist es, mit dem Auto nach Çıralı zu fahren und den schmalen Bach dazwischen zu überqueren, um zur Olympos-Seite zu gelangen.",
         sezlong: "Weitgehend unerschlossen; organisierte Vermietung begrenzt. Keine Liegen/Sonnenschirme, und kein Sicherheitsseil im Wasser.",
@@ -5135,7 +5138,7 @@ const PLAJLAR = [
         dalgaDurumu: "Das Meer ist meist steinig, aber klar und ruhig; Badeschuhe empfohlen."
       },
       ru: {
-        parkNotu: "Добраться можно через входные ворота древнего города Олимпос; парковка чётко не организована.",
+        parkNotu: "Платные парковки у входа в античный город; в районе пансионов есть бесплатные места. Билет в античный город оплачивается отдельно, а вход на пляж со стороны Чиралы бесплатный.",
         tuvaletNotu: "На самом пляже удобств нет; ближайший душ/туалет находится у входных ворот древнего города, примерно в 10-15 минутах ходьбы от пляжа.",
         yayaMesafe: "Около 10-15 минут пешком от входа/зоны обслуживания древнего города до пляжа; береговая линия около 3 км. По сути, это продолжение пляжа Чыралы, но прямого автомобильного сообщения между ними нет; самый практичный способ — доехать до Чыралы и перейти узкий ручей между ними, чтобы попасть на сторону Олимпоса.",
         sezlong: "В основном неразвита; организованная аренда ограничена. Нет шезлонгов/зонтиков и страховочного троса в воде.",
@@ -5222,7 +5225,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["gezenanne.com", "gezipgordum.com", "kesfetsek.com", "limancepte.com"],
-    haritaLinki: "https://maps.google.com/?q=Phaselis+Antik+Kenti+Kemer+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.52281,30.55274",
   },
 
   {
@@ -5245,7 +5248,7 @@ const PLAJLAR = [
     cocukUygun: "",
     kalabalik: "Otel şeridi boyunca popüler bir plaj.",
     temizlik: "Mavi Bayrak ödüllü.",
-    notlar: "2,9 km uzunluğunda; lüks otellerin önünden geçmesine rağmen belirli bölümleri halka açık tutuluyor. Zemin tanımında kaynaklar arasında küçük bir tutarsızlık var (kimi kaynak kumsal, kimi kaynak girişte küçük çakıl diyor) — bu yüzden karışık zemin olarak kaydedildi. Çam ormanlarıyla çevrili; birkaç kilometre mesafede yürüyüş rotalarıyla bilinen Göynük Kanyonu var. Su altı görüşü özellikle sabah saatlerinde iyi.",
+    notlar: "2,9 km uzunluğunda; lüks otellerin önünden geçmesine rağmen belirli bölümleri halka açık tutuluyor. Zemin kumsal, girişte yer yer küçük çakıl var. Çam ormanlarıyla çevrili; birkaç kilometre mesafede yürüyüş rotalarıyla bilinen Göynük Kanyonu var. Su altı görüşü özellikle sabah saatlerinde iyi.",
     ceviriler: {
       en: {
         parkNotu: "There's a paid parking fee per vehicle.",
@@ -5255,7 +5258,7 @@ const PLAJLAR = [
         aliverisYemeIcme: "There's stand service on the beach; water sports like parasailing, jet-ski, banana boat and scuba diving are offered.",
         kalabalik: "A popular beach along the hotel strip.",
         temizlik: "Blue Flag awarded.",
-        notlar: "2.9 km long; despite passing in front of luxury hotels, certain sections are kept open to the public. There's a minor inconsistency among sources regarding the ground description (some say sandy, others say small pebbles at the entrance) — hence recorded as mixed ground. Surrounded by pine forests; a few kilometers away is Göynük Canyon, known for its hiking routes. Underwater visibility is especially good in the morning hours."
+        notlar: "2.9 km long; although it runs in front of luxury hotels, certain sections are kept open to the public. The ground is sandy, with small pebbles in places at the entrance. Surrounded by pine forests; a few kilometres away is Göynük Canyon, known for its hiking routes. Underwater visibility is especially good in the morning."
       },
       de: {
         parkNotu: "Es gibt eine kostenpflichtige Parkgebühr pro Fahrzeug.",
@@ -5265,7 +5268,7 @@ const PLAJLAR = [
         aliverisYemeIcme: "Am Strand gibt es Kioskservice; Wassersportarten wie Parasailing, Jetski, Bananenboot und Gerätetauchen werden angeboten.",
         kalabalik: "Ein beliebter Strand entlang des Hotelstreifens.",
         temizlik: "Mit Blauer Flagge ausgezeichnet.",
-        notlar: "2,9 km lang; obwohl er vor Luxushotels verläuft, bleiben bestimmte Abschnitte öffentlich zugänglich. Es gibt eine kleinere Unstimmigkeit zwischen den Quellen bezüglich der Untergrundbeschreibung (manche sagen sandig, andere kleine Kiesel am Eingang) — daher als gemischter Untergrund erfasst. Von Pinienwäldern umgeben; wenige Kilometer entfernt liegt die für ihre Wanderwege bekannte Göynük-Schlucht. Die Sicht unter Wasser ist besonders am Morgen gut."
+        notlar: "2,9 km lang; obwohl er vor Luxushotels verläuft, bleiben bestimmte Abschnitte öffentlich zugänglich. Der Untergrund ist sandig, am Einstieg stellenweise kleine Kiesel. Von Pinienwäldern umgeben; wenige Kilometer entfernt liegt die für ihre Wanderwege bekannte Göynük-Schlucht. Die Sicht unter Wasser ist besonders morgens gut."
       },
       ru: {
         parkNotu: "Есть платная парковка за автомобиль.",
@@ -5275,7 +5278,7 @@ const PLAJLAR = [
         aliverisYemeIcme: "На пляже есть киоски; предлагаются водные виды спорта, такие как параcейлинг, гидроцикл, банан и дайвинг.",
         kalabalik: "Популярный пляж вдоль отельной полосы.",
         temizlik: "Награждён «Голубым флагом».",
-        notlar: "Длина 2,9 км; несмотря на прохождение перед роскошными отелями, определённые участки остаются открытыми для публики. Есть небольшое расхождение между источниками в описании дна (одни говорят песчаный, другие — мелкая галька у входа) — поэтому записано как смешанное дно. Окружён сосновыми лесами; в нескольких километрах находится каньон Гёйнюк, известный пешеходными маршрутами. Видимость под водой особенно хороша по утрам."
+        notlar: "Длина 2,9 км; хотя пляж проходит перед роскошными отелями, отдельные участки остаются открытыми для всех. Дно песчаное, у входа местами мелкая галька. Окружён сосновыми лесами; в нескольких километрах — каньон Гёйнюк, известный пешеходными маршрутами. Видимость под водой особенно хороша по утрам."
       }
     },
     fotograflar: [
@@ -5287,7 +5290,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["turkeyoutdoor.org", "gezinomi.com", "beachsearcher.com.tr", "herantalya.com"],
-    haritaLinki: "https://maps.google.com/?q=Göynük+Plajı+Kemer+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.66465,30.56313",
   },
 
   {
@@ -5656,7 +5659,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["isletmeler.alanya.bel.tr"],
-    haritaLinki: "https://maps.google.com/?q=Keykubat+Halk+Plajı+Alanya+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.53933,32.02490",
   },
 
   {
@@ -5723,7 +5726,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["alanya.bel.tr"],
-    haritaLinki: "https://maps.google.com/?q=Damlataş+Halk+Plajı+Alanya+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.54166,31.98829",
   },
 
   {
@@ -5778,7 +5781,7 @@ const PLAJLAR = [
     ],
     kaynak: "internet",
     kaynaklar: ["isletmeler.alanya.bel.tr", "mersinhaber.com", "alanyapostasi.com.tr", "yenialanya.com"],
-    haritaLinki: "https://maps.google.com/?q=Aysultan+Halk+Plajı+Alanya+Antalya"
+    haritaLinki: "https://www.google.com/maps/search/?api=1&query=36.31514,32.24530",
   }
 
 ];

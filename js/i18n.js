@@ -7,29 +7,13 @@ const DIL_ISIM = { tr: "Türkçe", en: "English", de: "Deutsch", ru: "Русск
 const I18N = {
   tr: {
     freeBadge: "Ücretsiz Halk Plajları",
-    heroTitle: "Nereye gidelim?",
-    heroSubtitle: "Güzel bir plajı herkes hak eder",
-    searchPlaceholder: "Plaj ara... (örn. Mimoza, Altınkum)",
-    seeAllBeaches: "Tüm Plajları Gör",
-    seeAllBeachesCity: (il) => `Tüm ${il} Plajlarını Gör`,
-    chooseCityTitle: "Önce şehir seç",
     beachSuffix: "plaj",
-    backToHome: "← Ana Sayfaya Dön",
-    districtsSubtitle: "En meşhur sahil ilçeleri",
-    comingSoon: "yakında",
-    districtsFooterNote: "Zamanla tüm ilçeler eklenecek 🙂",
-    searchNoResults: "Sonuç bulunamadı",
-    ratingMethodTitle: "⭐ Yıldız puanları nasıl hesaplanıyor?",
-    ratingMethodText: "Her plaj 3 yıldızdan başlar. Mavi Bayrak sertifikası varsa +1, kaynaklarda ulusal/uluslararası düzeyde tanınmış veya popüler olarak öne çıkıyorsa +1 yıldız eklenir. Kaynaklarda belirgin olumsuz yorumlar (kirli, bakımsız vb.) varsa 1 yıldız düşülür. Puanlar dışarıdan bir değerlendirme sitesinden alınmıyor; açık kaynak araştırmasına dayanan otomatik bir değerlendirmedir.",
 
-    pageTitleList: "Ücretsiz Halk Plajları Rehberi",
     backToHomePage: "← Ana Sayfa",
     listHeading: "🏖️ Ücretsiz Halk Plajları",
     listSubtitle: "Giriş ücreti yok. Sadece halk plajları.",
     priceNoticeList: '💡 Enflasyon ve hızlı fiyat değişimleri sebebiyle şezlong/tuvalet gibi hizmetlerde fiyat bilgisi verilmemektedir. Sadece "ücretli/ücretsiz" olduğu belirtilir.',
-    allCities: "Tüm Şehirler",
     allDistricts: "Tüm İlçeler",
-    moreFilters: "Diğer Filtreler",
     cityQuestion: "Hangi şehirde plaj arıyorsunuz?",
     districtQuestion: "Hangi ilçede?",
     filterQuestion: "Nasıl bir plaj istersiniz?",
@@ -41,21 +25,11 @@ const I18N = {
     clearFilters: "Filtreleri temizle",
     backToCities: "← Şehirler",
     showAllBeaches: (n) => `Tüm plajları göster (${n})`,
-    quickTitle: "Ne arıyorsun?",
     qKids: "Çocuklu aileye uygun",
     qFreePark: "Ücretsiz park",
-    qSand: "Kumsal",
     qShower: "Duşu var",
     qBlueFlag: "Mavi Bayraklı",
-    featuredTitle: "Öne çıkan plajlar",
-    heroStat: (n, il) => `${n} ücretsiz plaj · ${il} il`,
     clearQuick: "Kaldır",
-    allGrounds: "Tüm Zeminler",
-    allDepths: "Tüm Derinlikler",
-    allParking: "Tüm Park Durumları",
-    parkFreeOption: "Ücretsiz Park",
-    parkPartialOption: "Kısmi/Kısıtlı",
-    parkPaidOption: "Ücretli Park",
     resultsCount: (n) => `${n} plaj bulundu`,
     noMatch: "Bu filtrelere uyan plaj bulunamadı.",
     parkFree: "Ücretsiz Park",
@@ -65,9 +39,7 @@ const I18N = {
     parkNone: "Park Yok",
     showerYes: "Duş Var",
     toiletYes: "Tuvalet Var",
-    toiletNo: "Tuvalet Yok",
 
-    pageTitleDetail: "Plaj Detayı — Ücretsiz Halk Plajları",
     backToList: "← Listeye Dön",
     beachNotFoundTitle: "Plaj Bulunamadı",
     beachNotFoundMsg: "Bu plaj bulunamadı. Listeye dönüp tekrar deneyin.",
@@ -143,29 +115,13 @@ const I18N = {
 
   en: {
     freeBadge: "Free Public Beaches",
-    heroTitle: "Where shall we go?",
-    heroSubtitle: "Everyone deserves a great beach",
-    searchPlaceholder: "Search a beach... (e.g. Mimoza, Altınkum)",
-    seeAllBeaches: "See All Beaches",
-    seeAllBeachesCity: (il) => `See All ${il} Beaches`,
-    chooseCityTitle: "First, choose a city",
     beachSuffix: "beaches",
-    backToHome: "← Back to Home",
-    districtsSubtitle: "Most popular coastal districts",
-    comingSoon: "coming soon",
-    districtsFooterNote: "More districts will be added over time 🙂",
-    searchNoResults: "No results found",
-    ratingMethodTitle: "⭐ How are star ratings calculated?",
-    ratingMethodText: "Every beach starts at 3 stars. It gets +1 star for holding Blue Flag certification, and +1 star if sources describe it as nationally or internationally well-known or popular. 1 star is deducted if sources mention clear negative feedback (dirty, poorly maintained, etc.). Ratings aren't pulled from an external review site — they're an automatic assessment based on our open-source research.",
 
-    pageTitleList: "Free Public Beaches Guide",
     backToHomePage: "← Home",
     listHeading: "🏖️ Free Public Beaches",
     listSubtitle: "No entry fee. Public beaches only.",
     priceNoticeList: "💡 Due to inflation and fast-changing prices, we don't list exact prices for services like sunbeds/toilets — only whether they're \"paid\" or \"free\".",
-    allCities: "All Cities",
     allDistricts: "All Districts",
-    moreFilters: "More Filters",
     cityQuestion: "Which city are you looking for a beach in?",
     districtQuestion: "Which district?",
     filterQuestion: "What kind of beach would you like?",
@@ -177,21 +133,11 @@ const I18N = {
     clearFilters: "Clear filters",
     backToCities: "← Cities",
     showAllBeaches: (n) => `Show all beaches (${n})`,
-    quickTitle: "What are you looking for?",
     qKids: "Great for kids",
     qFreePark: "Free parking",
-    qSand: "Sandy beach",
     qShower: "Has showers",
     qBlueFlag: "Blue Flag",
-    featuredTitle: "Featured beaches",
-    heroStat: (n, il) => `${n} free beaches · ${il} provinces`,
     clearQuick: "Remove",
-    allGrounds: "All Ground Types",
-    allDepths: "All Depths",
-    allParking: "All Parking Types",
-    parkFreeOption: "Free Parking",
-    parkPartialOption: "Partial/Limited",
-    parkPaidOption: "Paid Parking",
     resultsCount: (n) => `${n} beaches found`,
     noMatch: "No beaches match these filters.",
     parkFree: "Free Parking",
@@ -201,9 +147,7 @@ const I18N = {
     parkNone: "No Parking",
     showerYes: "Shower Available",
     toiletYes: "Toilet Available",
-    toiletNo: "No Toilet",
 
-    pageTitleDetail: "Beach Details — Free Public Beaches",
     backToList: "← Back to List",
     beachNotFoundTitle: "Beach Not Found",
     beachNotFoundMsg: "This beach could not be found. Please go back to the list and try again.",
@@ -279,29 +223,13 @@ const I18N = {
 
   de: {
     freeBadge: "Kostenlose öffentliche Strände",
-    heroTitle: "Wohin soll's gehen?",
-    heroSubtitle: "Jeder verdient einen schönen Strand",
-    searchPlaceholder: "Strand suchen... (z. B. Mimoza, Altınkum)",
-    seeAllBeaches: "Alle Strände ansehen",
-    seeAllBeachesCity: (il) => `Alle Strände in ${il} ansehen`,
-    chooseCityTitle: "Zuerst eine Stadt wählen",
     beachSuffix: "Strände",
-    backToHome: "← Zurück zur Startseite",
-    districtsSubtitle: "Beliebteste Küstenbezirke",
-    comingSoon: "demnächst",
-    districtsFooterNote: "Weitere Bezirke werden nach und nach ergänzt 🙂",
-    ratingMethodTitle: "⭐ Wie werden die Sternebewertungen berechnet?",
-    ratingMethodText: "Jeder Strand startet mit 3 Sternen. +1 Stern gibt es bei Blaue-Flagge-Zertifizierung, +1 Stern, wenn Quellen ihn als national oder international bekannt oder beliebt beschreiben. 1 Stern wird abgezogen, wenn Quellen deutlich negatives Feedback erwähnen (schmutzig, schlecht gepflegt usw.). Die Bewertungen stammen nicht von einer externen Bewertungsseite — sie sind eine automatische Einschätzung auf Basis unserer offenen Quellenrecherche.",
-    searchNoResults: "Keine Ergebnisse gefunden",
 
-    pageTitleList: "Führer zu kostenlosen öffentlichen Stränden",
     backToHomePage: "← Startseite",
     listHeading: "🏖️ Kostenlose öffentliche Strände",
     listSubtitle: "Kein Eintritt. Nur öffentliche Strände.",
     priceNoticeList: "💡 Wegen Inflation und sich schnell ändernder Preise geben wir keine genauen Preise für Leistungen wie Liegen/Toiletten an — nur ob sie \"kostenpflichtig\" oder \"kostenlos\" sind.",
-    allCities: "Alle Städte",
     allDistricts: "Alle Bezirke",
-    moreFilters: "Weitere Filter",
     cityQuestion: "In welcher Stadt suchen Sie einen Strand?",
     districtQuestion: "Welcher Bezirk?",
     filterQuestion: "Was für einen Strand möchten Sie?",
@@ -313,21 +241,11 @@ const I18N = {
     clearFilters: "Filter zurücksetzen",
     backToCities: "← Städte",
     showAllBeaches: (n) => `Alle Strände anzeigen (${n})`,
-    quickTitle: "Was suchst du?",
     qKids: "Ideal für Kinder",
     qFreePark: "Kostenloses Parken",
-    qSand: "Sandstrand",
     qShower: "Mit Duschen",
     qBlueFlag: "Blaue Flagge",
-    featuredTitle: "Beliebte Strände",
-    heroStat: (n, il) => `${n} kostenlose Strände · ${il} Provinzen`,
     clearQuick: "Entfernen",
-    allGrounds: "Alle Untergrundarten",
-    allDepths: "Alle Wassertiefen",
-    allParking: "Alle Parkmöglichkeiten",
-    parkFreeOption: "Kostenloses Parken",
-    parkPartialOption: "Teilweise/Begrenzt",
-    parkPaidOption: "Kostenpflichtiges Parken",
     resultsCount: (n) => `${n} Strände gefunden`,
     noMatch: "Keine Strände entsprechen diesen Filtern.",
     parkFree: "Kostenloses Parken",
@@ -337,9 +255,7 @@ const I18N = {
     parkNone: "Kein Parkplatz",
     showerYes: "Dusche vorhanden",
     toiletYes: "Toilette vorhanden",
-    toiletNo: "Keine Toilette",
 
-    pageTitleDetail: "Strand-Details — Kostenlose öffentliche Strände",
     backToList: "← Zurück zur Liste",
     beachNotFoundTitle: "Strand nicht gefunden",
     beachNotFoundMsg: "Dieser Strand konnte nicht gefunden werden. Bitte zurück zur Liste gehen und erneut versuchen.",
@@ -415,29 +331,13 @@ const I18N = {
 
   ru: {
     freeBadge: "Бесплатные общественные пляжи",
-    heroTitle: "Куда отправимся?",
-    heroSubtitle: "Каждый заслуживает хороший пляж",
-    searchPlaceholder: "Поиск пляжа... (напр. Mimoza, Altınkum)",
-    seeAllBeaches: "Смотреть все пляжи",
-    seeAllBeachesCity: (il) => `Смотреть все пляжи: ${il}`,
-    chooseCityTitle: "Сначала выберите город",
     beachSuffix: "пляжей",
-    backToHome: "← Вернуться на главную",
-    districtsSubtitle: "Самые популярные прибрежные районы",
-    comingSoon: "скоро",
-    districtsFooterNote: "Со временем добавятся и остальные районы 🙂",
-    ratingMethodTitle: "⭐ Как рассчитывается рейтинг в звёздах?",
-    ratingMethodText: "Каждый пляж начинается с 3 звёзд. +1 звезда — за сертификат «Голубой флаг», +1 звезда — если источники описывают его как известный или популярный на национальном или международном уровне. 1 звезда вычитается, если источники упоминают явно негативные отзывы (грязно, плохое состояние и т.д.). Рейтинги не берутся со стороннего сайта отзывов — это автоматическая оценка на основе нашего открытого исследования.",
-    searchNoResults: "Ничего не найдено",
 
-    pageTitleList: "Путеводитель по бесплатным общественным пляжам",
     backToHomePage: "← Главная",
     listHeading: "🏖️ Бесплатные общественные пляжи",
     listSubtitle: "Без платы за вход. Только общественные пляжи.",
     priceNoticeList: "💡 Из-за инфляции и быстро меняющихся цен точные цены на шезлонги/туалеты не указываются — только пометка «платно» или «бесплатно».",
-    allCities: "Все города",
     allDistricts: "Все районы",
-    moreFilters: "Другие фильтры",
     cityQuestion: "В каком городе вы ищете пляж?",
     districtQuestion: "Какой район?",
     filterQuestion: "Какой пляж вы хотите?",
@@ -449,21 +349,11 @@ const I18N = {
     clearFilters: "Сбросить фильтры",
     backToCities: "← Города",
     showAllBeaches: (n) => `Показать все пляжи (${n})`,
-    quickTitle: "Что вы ищете?",
     qKids: "Для семей с детьми",
     qFreePark: "Бесплатная парковка",
-    qSand: "Песчаный пляж",
     qShower: "Есть душ",
     qBlueFlag: "Голубой флаг",
-    featuredTitle: "Популярные пляжи",
-    heroStat: (n, il) => `${n} бесплатных пляжей · ${il} провинции`,
     clearQuick: "Убрать",
-    allGrounds: "Все типы покрытия",
-    allDepths: "Вся глубина",
-    allParking: "Все виды парковки",
-    parkFreeOption: "Бесплатная парковка",
-    parkPartialOption: "Частично/ограничено",
-    parkPaidOption: "Платная парковка",
     resultsCount: (n) => `Найдено пляжей: ${n}`,
     noMatch: "Нет пляжей, соответствующих этим фильтрам.",
     parkFree: "Бесплатная парковка",
@@ -473,9 +363,7 @@ const I18N = {
     parkNone: "Парковки нет",
     showerYes: "Есть душ",
     toiletYes: "Есть туалет",
-    toiletNo: "Туалета нет",
 
-    pageTitleDetail: "О пляже — Бесплатные общественные пляжи",
     backToList: "← Назад к списку",
     beachNotFoundTitle: "Пляж не найден",
     beachNotFoundMsg: "Этот пляж не найден. Вернитесь к списку и попробуйте снова.",
@@ -569,14 +457,22 @@ const ENUM_I18N = {
   }
 };
 
+// Depolama kapalı/gizli modda bile sayfa çalışsın: hata olursa Türkçe'ye düş
+let _dilBellek = null;
 function getLang() {
-  const kayitli = localStorage.getItem(DIL_ANAHTARI);
-  return DESTEKLENEN_DILLER.includes(kayitli) ? kayitli : "tr";
+  if (_dilBellek) return _dilBellek;
+  let kayitli = null;
+  try { kayitli = localStorage.getItem(DIL_ANAHTARI); } catch (e) { kayitli = null; }
+  _dilBellek = DESTEKLENEN_DILLER.includes(kayitli) ? kayitli : "tr";
+  // Sayfanın dil etiketi seçilen dile uysun (tarayıcı çeviri teklifi ve sesli okuyucu için)
+  if (typeof document !== "undefined" && document.documentElement) document.documentElement.lang = _dilBellek;
+  return _dilBellek;
 }
 
 function setLang(lang) {
   if (!DESTEKLENEN_DILLER.includes(lang)) return;
-  localStorage.setItem(DIL_ANAHTARI, lang);
+  try { localStorage.setItem(DIL_ANAHTARI, lang); } catch (e) { /* depolama yoksa yalnızca bu sayfa için geçerli olur */ }
+  _dilBellek = lang;
   window.location.reload();
 }
 

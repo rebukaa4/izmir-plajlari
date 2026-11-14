@@ -32,7 +32,9 @@ if (!plaj) {
     baslik.classList.add("fotolu");
     if (onizleme) baslik.style.setProperty("--kapak", `url(${onizleme})`);
     const katman = (src, sonra) => { const im = new Image(); im.onload = () => { baslik.style.setProperty("--kapak", `url("${new URL(src, location.href).href}")`); baslik.classList.add("hazir"); sonra && sonra(); }; im.src = src; };
-    katman(typeof kucukFoto === "function" ? kucukFoto(kapak) : kapak, () => setTimeout(() => katman(kapak), 600));
+    // Başlıkta orta boy (1280 px) yeter; tam boy yalnızca büyüteçte açılır
+    const ortaKapak = typeof ortaFoto === "function" ? ortaFoto(kapak) : kapak;
+    katman(typeof kucukFoto === "function" ? kucukFoto(kapak) : kapak, () => setTimeout(() => katman(ortaKapak), 600));
     baslik.addEventListener("click", e => { if (!e.target.closest("a, button")) acLightbox(plaj.fotograflar, 0); });
   }
 

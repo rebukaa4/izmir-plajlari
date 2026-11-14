@@ -1,43 +1,35 @@
 // Sade ana sayfa: arkada kayan plaj fotoğrafları, önde "Hangi şehirde?" sorusu ve şehir düğmeleri.
+// Veri: js/ozet.js (küçük özet) — tüm plaj verisi burada yüklenmez.
 
 dilSeciciOlustur("dil-secici");
 
-// Şehir sırası (uygulamada plajı olan şehirler bu sırayla gösterilir)
-const SEHIR_SIRASI = ["İzmir", "Aydın", "Muğla", "Antalya"];
+const ozet = typeof OZET !== "undefined" ? OZET : { sehirler: [], vitrin: [] };
+const ortaYol = typeof ortaFoto === "function" ? ortaFoto : f => f;
+const kucukYol = typeof kucukFoto === "function" ? kucukFoto : f => f;
 
-// ---------- Kayan vitrin fotoğrafları (elle seçilmiş manzaralar: [plaj id, fotoğraf sırası, kadraj]) ----------
-const VITRIN_SECIMI = [[34, 0], [55, 0], [74, 0], [43, 0, "center 88%"], [2, 0], [51, 5], [70, 4]];
-const vitrinFotolari = VITRIN_SECIMI
-  .map(([id, i, konum]) => {
-    const p = PLAJLAR.find(x => x.id === id);
-    return p && p.fotograflar && p.fotograflar[i] ? { foto: p.fotograflar[i], konum } : null;
-  })
-  .filter(Boolean);
-
+// ---------- Kayan vitrin fotoğrafları ----------
 const slaytKutusu = document.getElementById("vitrin-slaytlar");
 let aktifSlayt = 0, slaytZamani = null;
 
-vitrinFotolari.forEach((v, i) => {
+ozet.vitrin.forEach((v, i) => {
   const s = document.createElement("div");
   s.className = "vitrin-slayt";
   if (v.konum) s.style.backgroundPosition = v.konum;
-  const onizleme = typeof KAPAK_ONIZLEME !== "undefined" && KAPAK_ONIZLEME[v.foto];
-  if (onizleme) s.style.backgroundImage = `url(${onizleme})`;
+  if (v.onizleme) s.style.backgroundImage = `url(${v.onizleme})`;
+  const goster = src => { s.style.backgroundImage = `url("${new URL(src, location.href).href}")`; s.classList.add("hazir"); };
   const img = new Image();
   img.decoding = "async";
-  img.onload = () => {
-    s.style.backgroundImage = `url(${img.src})`;
-    s.classList.add("hazir");
-    if (i === 0) perdeyiKapat();
-  };
+  img.onload = () => { goster(img.src); if (i === 0) perdeyiKapat(); };
+  // Orta boy kopya yoksa (eski önbellek vb.) büyük fotoğrafa düş
+  img.onerror = () => { if (!img.dataset.yedek) { img.dataset.yedek = "1"; img.src = v.foto; } };
   if (i === 0) {
     img.fetchPriority = "high";
-    img.src = kucukFoto(v.foto);
-    const buyuk = new Image();
-    buyuk.onload = () => { s.style.backgroundImage = `url(${buyuk.src})`; };
-    setTimeout(() => { buyuk.src = v.foto; }, 1200);
+    img.src = kucukYol(v.foto);                      // ilk kare anında gelsin
+    const orta = new Image();
+    orta.onload = () => goster(orta.src);
+    setTimeout(() => { orta.src = ortaYol(v.foto); }, 900);
   } else {
-    setTimeout(() => { img.src = v.foto; }, 1500 + i * 400);
+    setTimeout(() => { img.src = ortaYol(v.foto); }, 1500 + i * 500);
   }
   slaytKutusu.appendChild(s);
 });
@@ -50,10 +42,10 @@ function slaytGoster(i) {
 function slaytZamanla() {
   clearInterval(slaytZamani);
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  slaytZamani = setInterval(() => slaytGoster((aktifSlayt + 1) % vitrinFotolari.length), 5200);
+  slaytZamani = setInterval(() => slaytGoster((aktifSlayt + 1) % ozet.vitrin.length), 5200);
 }
 
-if (vitrinFotolari.length) { slaytGoster(0); slaytZamanla(); }
+if (ozet.vitrin.length) { slaytGoster(0); slaytZamanla(); }
 
 // ---------- Açılış perdesi: ilk fotoğraf gelince (en geç 1.6 sn) yumuşakça kalkar ----------
 const perde = document.getElementById("giris-perde");
@@ -69,11 +61,7 @@ setTimeout(perdeyiKapat, 1600);
 
 // ---------- Şehir düğmeleri ----------
 const sehirKutusu = document.getElementById("sehir-dugmeleri");
-const veriliSehirler = SEHIR_SIRASI.filter(il => PLAJLAR.some(p => p.il === il))
-  .concat([...new Set(PLAJLAR.map(p => p.il))].filter(il => !SEHIR_SIRASI.includes(il)));
-
-veriliSehirler.forEach((il, i) => {
-  const sayi = PLAJLAR.filter(p => p.il === il).length;
+ozet.sehirler.forEach(({ il, sayi }, i) => {
   const a = document.createElement("a");
   a.className = "sehir-dugme";
   a.style.setProperty("--sira", i);

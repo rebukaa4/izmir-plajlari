@@ -26,7 +26,7 @@ const PLAJ_FILTRELERI = [
   { anahtar: "cocuk", ikon: "👨‍👩‍👧", etiket: "qKids", karsit: ["derin"], test: cocugaUygun },
   { anahtar: "park", ikon: "🅿️", etiket: "qFreePark", test: p => p.park === "ucretsiz" },
   { anahtar: "dus", ikon: "🚿", etiket: "qShower", test: p => p.dus === true },
-  { anahtar: "mavi", ikon: "🏳️", etiket: "qBlueFlag", test: p => /mavi bayrak/i.test(`${p.temizlik} ${p.notlar}`) }
+  { anahtar: "mavi", ikon: "🏳️", etiket: "qBlueFlag", test: p => { const m = `${p.temizlik} ${p.notlar}`.toLocaleLowerCase("tr-TR"); return /mavi bayrak/.test(m) && !/(daha önce|eskiden|önceden|geçmişte|bir zamanlar)[^.]{0,40}mavi bayrak/.test(m); } }
 ];
 
 // Eski bağlantılar (önceki ana sayfa kısayolları) bozulmasın

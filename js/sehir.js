@@ -23,11 +23,15 @@ const fotoSecimi = SEHIR_FOTO[il];
 const kapakPlaj = fotoSecimi ? PLAJLAR.find(p => p.id === fotoSecimi[0]) : sehirPlajlari.find(p => p.fotograflar && p.fotograflar.length);
 const kapak = kapakPlaj && kapakPlaj.fotograflar[fotoSecimi ? fotoSecimi[1] : 0];
 if (kapak) {
+  // kapaklar.js yüklenememişse sayfa yine de çalışsın: önizlemeyi atla, büyük fotoğrafa düş
+  const onizleme = typeof KAPAK_ONIZLEME !== "undefined" && KAPAK_ONIZLEME[kapak];
+  const kucuk = typeof ortaFoto === "function" ? ortaFoto(kapak) : (typeof kucukFoto === "function" ? kucukFoto(kapak) : kapak);
   const tam = src => `url("${new URL(src, location.href).href}")`;
-  if (KAPAK_ONIZLEME[kapak]) baslik.style.setProperty("--kapak", `url(${KAPAK_ONIZLEME[kapak]})`);
+  if (onizleme) baslik.style.setProperty("--kapak", `url(${onizleme})`);
   const im = new Image();
   im.onload = () => baslik.style.setProperty("--kapak", tam(im.src));
-  im.src = kucukFoto(kapak);
+  im.onerror = () => { if (im.src !== new URL(kapak, location.href).href) im.src = kapak; };
+  im.src = kucuk;
 }
 
 // ---------- İlçeler (en çok plajı olan önce) ----------

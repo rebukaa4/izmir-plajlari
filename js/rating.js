@@ -8,7 +8,8 @@ function plajMetniBirlestir(p) {
 function plajYildizHesapla(p) {
   const metin = plajMetniBirlestir(p);
   let puan = 3;
-  const maviBayrak = /mavi bayrak/.test(metin);
+  // "daha önce / eskiden Mavi Bayrak almış" gibi geçmiş zaman ifadeleri sayılmaz
+  const maviBayrak = /mavi bayrak/.test(metin) && !/(daha önce|eskiden|önceden|geçmişte|bir zamanlar)[^.]{0,40}mavi bayrak/.test(metin);
   const taninmis = TANINMISLIK_DESENI.test(metin);
   const negatif = NEGATIF_DESENI.test(metin);
 
