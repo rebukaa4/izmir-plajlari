@@ -7,30 +7,25 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<meta name="theme-color" content="#06324a">
+<meta name="theme-color" content="#00324f">
 <meta name="color-scheme" content="light only">
 <!-- İlk karede beyaz ekran görünmesin: sayfa daha yüklenmeden deniz rengi -->
 <style>
-  html, body { background: #06324a; }
+  html, body { background: #00324f; }
   .giris-perde { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center;
-    background: radial-gradient(120% 80% at 50% 30%, #0e7fa6 0%, #06324a 70%); transition: opacity .55s ease, visibility .55s; }
+    background: radial-gradient(120% 80% at 50% 30%, #0e86ad 0%, #00324f 70%); transition: opacity .55s ease, visibility .55s; }
   .giris-perde.kapandi { opacity: 0; visibility: hidden; }
 </style>
 <link rel="preload" href="fonts/baloo2-800-latinext.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/fonts.css?v=1">
 <link rel="stylesheet" href="css/style.css?v=53">
-<link rel="stylesheet" href="css/anasayfa.css?v=5">
+<link rel="stylesheet" href="css/anasayfa.css?v=6">
 </head>
 <body class="anasayfa-body yeni-anasayfa sade">
 
 <div class="giris-perde" id="giris-perde" aria-hidden="true">
   <div class="giris-logo">
-    <svg viewBox="0 0 120 120" class="giris-svg">
-      <circle class="g-gunes" cx="82" cy="36" r="16"/>
-      <path class="g-semsiye" d="M22 66 Q60 20 98 66 Q85 58 73 64 Q60 56 47 64 Q35 58 22 66Z"/>
-      <path class="g-sap" d="M60 60 L60 96"/>
-      <path class="g-dalga" d="M14 98 q11-8 23 0 t23 0 t23 0 t23 0"/>
-    </svg>
+    <img class="giris-amblem" src="icons/icon-192.png" alt="" width="120" height="120">
     <div class="giris-isim">Halk Plajları</div>
   </div>
 </div>
